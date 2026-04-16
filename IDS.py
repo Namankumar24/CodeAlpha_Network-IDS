@@ -46,3 +46,4 @@ print("🚀 IDS Running... Press Ctrl+C to stop")
 
 # 👉 IMPORTANT: Change interface if needed (Wi-Fi / Ethernet)
 sniff(prn=detect_packet, store=False)
+
