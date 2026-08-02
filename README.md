@@ -49,7 +49,7 @@ Network-IDS/
 ### 1. Clone the Repository
 
 ```
-git clone https://github.com/Namankumar24/CodeAlpha_Network-IDS.git
+git clone https://github.com/Namankumar24/Network-IDS.git
 cd Network-IDS
 ```
 
