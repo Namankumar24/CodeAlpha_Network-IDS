@@ -29,7 +29,7 @@ This project is a **real-time Network Intrusion Detection System (NIDS)** built 
 ## 🏗️ Project Structure
 
 ```
-CodeAlpha_Network-IDS/
+Network-IDS/
 │── IDS.py
 │── README.md
 ```
@@ -50,7 +50,7 @@ CodeAlpha_Network-IDS/
 
 ```
 git clone https://github.com/Namankumar24/CodeAlpha_Network-IDS.git
-cd CodeAlpha_Network-IDS
+cd Network-IDS
 ```
 
 ### 2. Install Dependencies
